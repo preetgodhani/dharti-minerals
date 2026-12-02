@@ -1,2 +1,11 @@
-# dharti-minerals
-Dharti Minerals — interactive company acquisition presentation
+# Dharti Minerals
+
+Interactive company acquisition presentation.
+
+## Hosting
+
+Static HTML, CSS and JavaScript. GitHub Pages can serve the `main` branch from the repository root. No build step or server is required.
+
+## Local preview
+
+Run `python3 -m http.server 8000` in this folder, then open http://localhost:8000.
