@@ -1,0 +1,1 @@
+(()=>{const menu=document.querySelector('.guide-menu');if(!menu)return;function close(){menu.open=false}menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));window.addEventListener('hashchange',close);document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.addEventListener('click',e=>{if(!menu.contains(e.target))close()})})();

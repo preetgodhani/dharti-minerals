@@ -8,7 +8,7 @@ const descriptions=[
 ['ORE PREPARATION','Break it down.<br>Prepare the feed.','Crushing and screening prepare material for separation. The gravity platform brings together crushers, conveyors, slurry preparation and classification.','#process','Explore gravity processing'],
 ['GRAVITY SEPARATION','Less material.<br>More concentration.','Gravity equipment separates heavier mineral particles from the surrounding material. Concentrators and sluices produce a concentrate for further evaluation and recovery.','#process','Explore the concentration circuit'],
 ['THERMAL PROCESSING','Recover.<br>Then transform.','The smelting route applies heat to a prepared gold-bearing charge. Furnace equipment, extraction and handling support the route toward a metal product.','#process','Explore furnace and smelting'],
-['GOLD DORÉ','The next form<br>of value.','Doré is the intended metal-product stage. Assay establishes its composition; actual production, purity and commercial performance are determined by operating results.','#partnership','Discuss the acquisition']];
+['GOLD DORÉ','The next form<br>of value.','Doré is the intended metal-product stage. Assay establishes its composition; actual production, purity and commercial performance are determined by operating results.','#partnership','Discuss the projects']];
 const navigation=[...document.querySelectorAll('[data-journey]')];let width=0,height=0,dpr=1,phase=0,target=0,lastStage=-1,time=0,inView=false,lastTime=0;
 let seed=703;const random=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
 const pointCount=matchMedia('(max-width:600px)').matches?650:1250;

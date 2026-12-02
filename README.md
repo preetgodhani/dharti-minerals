@@ -1,6 +1,6 @@
 # Dharti Minerals
 
-Interactive company acquisition presentation.
+Interactive investor guide to Dharti Minerals.
 
 ## Hosting
 
