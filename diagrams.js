@@ -38,7 +38,7 @@ const systems={gravity:{steps:[
 ['De-aeration','Solution preparation','vacuum','De-aeration is the next step in the presentation’s Merrill–Crowe process description.',['Vacuum tower','Vacuum pump']],
 ['Zinc precipitation','Recover dissolved gold','zinc','The prepared solution enters the zinc-precipitation stage.',['Zinc-precipitation equipment']],
 ['Precipitate filtration','Collect the solids','filter','Filtration collects the precipitated gold-bearing material for the smelting stage.',['Zinc filter press']],
-['Smelting','Imported smelting unit','furnace','The smelting route brings together furnace equipment and fume extraction. The furnace package includes a 100 kW induction furnace and a 100 kg hydraulically tilting crucible.',['Smelting furnace','Fume-extraction hood']],
+['Smelting','Operational smelting unit','furnace','The smelting route brings together furnace equipment and fume extraction. The furnace package includes a 100 kW induction furnace and a 100 kg hydraulically tilting crucible.',['Smelting furnace','Fume-extraction hood']],
 ['Gold doré','Product stage','gold','Gold doré is the intended product shown in the recovery-system illustration. This is a process output, not evidence of an achieved production volume.',['Doré product']]
 ],branches:[]},lab:{steps:[
 ['Sample preparation','4.5 m × 3.5 m','balance','The first bay receives and prepares samples through drying, pulverising, size preparation and weighing.',['230 L drying oven DDOGL-230BE','DJC100B primary laboratory jaw crusher','DP2000 pulveriser with millmate','6 × DB2000 chrome-steel bowl sets','Riffle splitter','Sieve shaker (DSS200)','Analytical balance (HZK-FA300S)','Balance (HZQ-B50)','Sample shelving']],
